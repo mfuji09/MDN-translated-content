@@ -3,10 +3,10 @@ title: "blob: URL"
 short-title: "blob:"
 slug: Web/URI/Reference/Schemes/blob
 l10n:
-  sourceCommit: a4c63d2855b2f557e7d1ee821dee65011d569a41
+  sourceCommit: d03614fe98630cafaed2f89463a7be2dca5da32b
 ---
 
-**blob （またはオブジェクト） URL**、すなわち blob: スキームが接頭辞として付いた URL を使用すると、 {{domxref("Blob")}} や {{domxref("MediaSource")}} を、 {{HTMLElement("img")}} 要素など、URL でのみ使用するように設計されている他の API と統合することができます。 blob URL は、ローカルで生成されたデータのダウンロードを開始したり、そのデータに移動したりするためにも使用できます。これらは不透明な識別子として設計されているため（つまり、手書きで記述してはいけません）、 {{domxref("URL.createObjectURL_static", "URL.createObjectURL()")}} や {{domxref("URL.revokeObjectURL_static", "URL.revokeObjectURL()")}} 関数を使用して管理する必要があります。
+**blob （またはオブジェクト） URL**、すなわち `blob:` スキームが接頭辞として付いた URL を使用すると、 {{domxref("Blob")}} や {{domxref("MediaSource")}} を、 {{HTMLElement("img")}} 要素など、URL でのみ使用するように設計されている他の API と統合することができます。 blob URL は、ローカルで生成されたデータのダウンロードを開始したり、そのデータに移動したりするためにも使用できます。これらは不透明な識別子として設計されているため（つまり、手書きで記述してはいけません）、 {{domxref("URL.createObjectURL_static", "URL.createObjectURL()")}} や {{domxref("URL.revokeObjectURL_static", "URL.revokeObjectURL()")}} 関数を使用して管理する必要があります。
 
 blob URL は [data URL](/ja/docs/Web/URI/Reference/Schemes/data) とよく似ています。どちらも、メモリー内のリソースを URL として表すことができます。違いは、data URL はリソースを自身に埋め込み、サイズに厳しい制限があるのに対し、 blob URL はバックエンドの `Blob` または `MediaSource` を必要とし、より大きなリソースを表すことができる点です。
 
@@ -47,6 +47,8 @@ document.body.appendChild(img);
 ### ストレージ分割
 
 blob URL 経由のリソースへのアクセスは、他のすべてのストレージ機構と同じ制限、つまり[状態の分割](/ja/docs/Web/Privacy/Guides/State_Partitioning)の対象となります。 blob URL には、関連付けられた作成元のオリジン（URL 自体に格納される）があり、作成元の環境とストレージキーが一致する環境からのみ取得できます。 blob URL のナビゲーションは、この制限の対象ではありませんが、ブラウザーは、 blob URL へのサイト間ナビゲーションに対して [`noopener`](/ja/docs/Web/HTML/Reference/Attributes/rel/noopener) などのプライバシー保護措置を適用する場合があります。
+
+ストレージキー制限に対する別の例外は、blob URL から読み込まれた最上位の文書であれば、ストレージキーが異なる場合でも自身の URL を取得できることです。たとえば、サードパーティの {{HTMLElement("iframe")}} がメディアファイル用の blob URL を作成し、それを {{domxref("Window.open()")}} で新しいウィンドウに開いた場合、ブラウザーはメディアファイル用に生成した文書に表示し、その文書内のメディア要素でも blob URL を読み込むことができます。
 
 ### メディアストリームにオブジェクト URL を使用
 
