@@ -13,7 +13,7 @@ l10n:
 
 ## ビュー進行タイムライン入門
 
-[CSS アニメーション](/ja/docs/Web/CSS/Guides/Animations)は、要素に {{cssxref("animation-name")}} プロパティ（または一括指定の {{cssxref("animation")}} プロパティ）を使用して {{cssxref("@keyframes")}} アニメーションを結合することで作成します。キーフレームはアニメーションの動作を定義し、{{cssxref("animation-timeline")}} は要素がそれらのキーフレームをどのタイミングと方法で進行するかを決定します。
+[CSS アニメーション](/ja/docs/Web/CSS/Guides/Animations)は、要素に {{cssxref("@keyframes")}} アニメーションを、{{cssxref("animation-name")}} プロパティ（または一括指定の {{cssxref("animation")}} プロパティ）をで結合することで作成します。キーフレームはアニメーションの動作を定義し、{{cssxref("animation-timeline")}} は要素がそれらのキーフレームをどのタイミングと方法で進行するかを決定します。
 
 デフォルトでは、アニメーションのタイムラインは文書のデフォルトの時間ベースの {{domxref("DocumentTimeline")}} です。[CSS スクロール駆動アニメーション](/ja/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines)では、時間の経過ではなく、ユーザーによるスクロール（[スクロール進行タイムライン](/ja/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines#スクロール進行タイムライン)）または要素の可視性（[ビュー進行タイムライン](/ja/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines#ビュー進行タイムライン)）によって、アニメーションのタイムライン、つまり進行が駆動されます。
 
@@ -330,7 +330,11 @@ body svg {
 
 ```css hidden live-sample___cover_contain
 body::before {
+<<<<<<< HEAD
   content: "contain 対 cover";
+=======
+  content: "contain と cover";
+>>>>>>> e3e556c7baf (タイムライン範囲名を理解するを新規翻訳)
 }
 #A,
 #B {
@@ -500,7 +504,11 @@ body::before {
 
 ```css hidden live-sample___entry_crossing
 body::before {
+<<<<<<< HEAD
   content: "entry 対 entry-crossing";
+=======
+  content: "entry と entry-crossing";
+>>>>>>> e3e556c7baf (タイムライン範囲名を理解するを新規翻訳)
 }
 #A::after {
   content: " ( entry )";
@@ -590,7 +598,11 @@ body::before {
 
 ```css hidden live-sample___exit_crossing
 body::before {
+<<<<<<< HEAD
   content: "exit 対 exit-crossing";
+=======
+  content: "exit と exit-crossing";
+>>>>>>> e3e556c7baf (タイムライン範囲名を理解するを新規翻訳)
 }
 #A::after {
   content: " ( exit )";
