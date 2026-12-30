@@ -330,11 +330,7 @@ body svg {
 
 ```css hidden live-sample___cover_contain
 body::before {
-<<<<<<< HEAD
-  content: "contain 対 cover";
-=======
   content: "contain と cover";
->>>>>>> e3e556c7baf (タイムライン範囲名を理解するを新規翻訳)
 }
 #A,
 #B {
@@ -504,11 +500,7 @@ body::before {
 
 ```css hidden live-sample___entry_crossing
 body::before {
-<<<<<<< HEAD
-  content: "entry 対 entry-crossing";
-=======
   content: "entry と entry-crossing";
->>>>>>> e3e556c7baf (タイムライン範囲名を理解するを新規翻訳)
 }
 #A::after {
   content: " ( entry )";
@@ -598,11 +590,7 @@ body::before {
 
 ```css hidden live-sample___exit_crossing
 body::before {
-<<<<<<< HEAD
-  content: "exit 対 exit-crossing";
-=======
   content: "exit と exit-crossing";
->>>>>>> e3e556c7baf (タイムライン範囲名を理解するを新規翻訳)
 }
 #A::after {
   content: " ( exit )";
