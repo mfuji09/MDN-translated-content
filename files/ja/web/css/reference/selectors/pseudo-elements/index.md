@@ -2,7 +2,7 @@
 title: 擬似要素
 slug: Web/CSS/Reference/Selectors/Pseudo-elements
 l10n:
-  sourceCommit: 21d2342d16ed78d6c72c66a71599125eb2405a31
+  sourceCommit: bc294cca926abf68e1cbf8026f0bae1bf6a95325
 ---
 
 CSS の **擬似要素** (Pseudo-elements) は、セレクターに付加するキーワードで、選択された要素の特定の部分にスタイル付けできるようにするものです。
@@ -34,8 +34,7 @@ p::first-line {
 
 擬似要素は、対象要素の現在の状態に基づいて選択することができます。例えば、`p:hover::first-line` は、段落自体にカーソルが置かれているとき（擬似クラス）、その段落の最初の行（擬似要素）を選択します。
 
-> [!NOTE]
-> [セレクターリスト](/ja/docs/Web/CSS/Guides/Selectors/Selector_structure#セレクターリスト)に無効なセレクターが含まれている場合、そのスタイルブロック全体が無効になります。
+仕様では、一部の擬似要素をその対象要素の現在の状態に基づいて選択できるようになっています。その場合、擬似要素が選択されるのは、擬似要素と同じ状態にあるときだけです。例えば、`::picker(select):hover` は、カスタマイズ可能な {{htmlelement("select")}} 要素の現在ホバーされている子孫要素を選択します。ただし、{{cssxref("::picker()")}} 擬似要素では選択されない最初の {{htmlelement("button")}} 子要素は除外されます。ただし、[セレクターリスト](/ja/docs/Web/CSS/Guides/Selectors/Selector_structure#セレクターリスト)に無効なセレクターが含まれている場合はスタイルブロック全体が無視されるため、指定する状態がその擬似要素で対応されていることを確認してください。
 
 ## 組版擬似要素
 
